@@ -11,7 +11,7 @@ public class Main {
 
         int[] durasi = { 3, 4, 2, 10 };
 
-        PengelolaLayanan pengelola = new PengelolaLayanan("Budi");
+        PengelolaLayanan pengelola = new PengelolaLayanan("Nanas");
 
         for (int i = 0; i < daftar.size(); i++) {
             System.out.println("=============== Layanan " + (i + 1) + " ===============");
